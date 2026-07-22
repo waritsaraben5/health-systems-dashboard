@@ -1,0 +1,14 @@
+# Copyrighted source material — kept local, never published.
+# OECD WP 769 (© OECD), Handbook of Healthcare Delivery Systems (CRC Press),
+# IFMSA programme, Thai Health at a Glance, Ottawa Charter, teaching framework,
+# and the Year-1 lecture outline. These informed the dashboard but may not be
+# redistributed.
+*.pdf
+
+# Incomplete browser download
+*.crdownload
+
+# OS / editor cruft
+Thumbs.db
+.DS_Store
+scripts/candidates*.json
